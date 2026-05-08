@@ -1,0 +1,17 @@
+num_qubits,benchmark,g1,g2,total_gates,fused_gates
+30,long_range_entanglement,3600,900,4500,8
+31,long_range_entanglement,3844,961,4805,12
+32,long_range_entanglement,4096,1024,5120,8
+33,long_range_entanglement,4096,1024,5120,8
+34,long_range_entanglement,4624,1156,5780,9
+35,long_range_entanglement,4900,1225,6125,13
+36,long_range_entanglement,5184,1296,6480,9
+37,long_range_entanglement,5476,1369,6845,15
+30,regular_entanglement,3480,870,4350,673
+31,regular_entanglement,3720,930,4650,720
+32,regular_entanglement,3968,992,4960,766
+33,regular_entanglement,4224,1056,5280,816
+34,regular_entanglement,4488,1122,5610,865
+35,regular_entanglement,4760,1190,5950,918
+36,regular_entanglement,5040,1260,6300,970
+37,regular_entanglement,5328,1332,6660,1026
